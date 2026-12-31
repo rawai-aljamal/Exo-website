@@ -1,0 +1,868 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#061a2b"><title>EXO | Medical Portfolio</title>
+<meta name="description" content="EXO — كتالوج المنتجات والبروشورات والملفات العلمية حسب التخصص. Medical &amp; scientific portfolio for healthcare professionals.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#061a2b;--navy2:#0b2e47;--deep:#04141f;--teal:#28b7a5;--teal-d:#0f8d80;--mint:#a5eadc;--ink:#152a3b;--muted:#6c8090;--bg:#f4f8f9;--line:#e3ecee;--white:#fff;
+--sh-s:0 1px 2px #08243a0a,0 6px 18px #08243a0d;--sh-m:0 2px 6px #08243a0f,0 18px 40px #08243a1a;--sh-l:0 8px 20px #08243a14,0 34px 70px #08243a24;
+--r-l:22px;--r-m:15px;--r-s:11px;--ease:cubic-bezier(.22,.8,.28,1)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Cairo,system-ui,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(900px 500px at 85% -10%,#d9f2ee66,transparent 70%),radial-gradient(700px 420px at 0% 20%,#e6eef155,transparent 70%)}
+.wrap{width:min(1160px,calc(100% - 40px));margin:auto;position:relative;z-index:1}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:8px}
+/* ---------- hero ---------- */
+.hero{position:relative;color:#fff;padding:20px 0 108px;overflow:hidden;background:
+ radial-gradient(ellipse 60% 80% at 78% 8%,#1d6273 0%,transparent 55%),
+ radial-gradient(ellipse 50% 60% at 8% 90%,#0d4f5e 0%,transparent 60%),
+ linear-gradient(128deg,#04121d 0%,#07253a 45%,#0b3b4b 100%)}
+.hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff0a 1px,transparent 1px),linear-gradient(90deg,#ffffff0a 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse 70% 70% at 50% 40%,#000 20%,transparent 78%);opacity:.55;pointer-events:none}
+.glow{position:absolute;border-radius:50%;filter:blur(46px);opacity:.5;pointer-events:none;animation:float 16s ease-in-out infinite}
+.glow.a{width:340px;height:340px;background:#1ec3ae55;top:-90px;inset-inline-end:-40px}
+.glow.b{width:280px;height:280px;background:#2b7fa855;bottom:-110px;inset-inline-start:-60px;animation-delay:-7s}
+@keyframes float{0%,100%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(0,-26px,0) scale(1.06)}}
+.nav{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:2}
+.brand{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none}
+.mark{width:46px;height:46px;border-radius:15px;background:linear-gradient(145deg,#3fd6c0,#0d7c86);display:grid;place-items:center;font-size:22px;box-shadow:0 8px 24px #0bd0b83d,inset 0 1px 0 #ffffff55;transition:transform .4s var(--ease)}
+.brand:hover .mark{transform:rotate(-8deg) scale(1.05)}
+.brand strong{font:800 16px Manrope,Cairo;letter-spacing:1.4px;display:block}
+.brand small{display:block;font:700 8.5px Manrope,Cairo;letter-spacing:2.6px;color:#a9c9d2;margin-top:1px}
+.lang{border:1px solid #ffffff3d;background:#ffffff10;color:#fff;border-radius:25px;padding:9px 17px;cursor:pointer;font:800 11.5px Cairo;backdrop-filter:blur(8px);transition:.25s var(--ease);display:flex;align-items:center;gap:7px}
+.lang:hover{background:#ffffff1f;border-color:#ffffff66;transform:translateY(-1px)}
+.lang svg{width:14px;height:14px;opacity:.85}
+.heroGrid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:34px;padding-top:58px;position:relative;z-index:2}
+.eyebrow{color:var(--mint);font-size:11.5px;font-weight:800;letter-spacing:.4px;display:inline-flex;align-items:center;gap:8px;background:#a5eadc14;border:1px solid #a5eadc33;padding:6px 13px;border-radius:20px}
+.eyebrow::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 4px #a5eadc26;animation:pulse 2.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 4px #a5eadc22}50%{box-shadow:0 0 0 8px #a5eadc0d}}
+h1{font-size:clamp(30px,4.4vw,52px);line-height:1.28;margin:18px 0 14px;font-weight:900;letter-spacing:-.5px}
+h1 .grad{background:linear-gradient(100deg,#a5eadc,#4dd7c3 55%,#8ad9e8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{color:#c3d7de;max-width:590px;font-size:13.5px;margin:0}
+.heroActions{display:flex;align-items:center;gap:14px;margin-top:24px;flex-wrap:wrap}
+.cta{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(140deg,#3ad3bd,#17a294);color:#04262b;text-decoration:none;border-radius:12px;padding:12px 22px;font-size:12.5px;font-weight:900;box-shadow:0 12px 30px #12b7a53d;transition:.25s var(--ease)}
+.cta:hover{transform:translateY(-2px);box-shadow:0 18px 40px #12b7a552}
+.cta span.ar{transition:transform .25s var(--ease)}
+.cta:hover span.ar{transform:translateX(-4px)}
+.heroMeta{display:flex;gap:18px;color:#9fbcc6;font-size:11px;font-weight:700}
+.heroMeta b{display:block;color:#fff;font:800 15px Manrope,Cairo}
+.art{height:250px;display:grid;place-items:center;position:relative}
+.orb{width:206px;height:206px;border-radius:50%;border:1px solid #a5eadc5c;background:radial-gradient(circle at 35% 30%,#53d9c533,transparent 55%),radial-gradient(circle,#0b5364,#0b2d45 70%);box-shadow:0 0 80px #28b9a52e,inset 0 0 60px #0bd0b81a;position:relative;animation:breathe 7s ease-in-out infinite}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.035)}}
+.orb:before,.orb:after{content:"";position:absolute;inset:23px;border:1px solid #b5f7e64d;border-radius:50%;transform:rotate(45deg) scaleX(.55)}
+.orb:after{transform:rotate(-45deg) scaleX(.55)}
+.orbit{position:absolute;inset:-30px;border:1px dashed #a5eadc2e;border-radius:50%;animation:spin 26s linear infinite}
+.orbit::before{content:"";position:absolute;top:8px;inset-inline-start:50%;width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 14px var(--mint)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.core{position:absolute;inset:74px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#d5fff2,#28b8a6 48%,#087080);box-shadow:0 0 40px #36d7c9b8}
+/* ---------- shell ---------- */
+main{margin-top:-56px;position:relative;padding-bottom:64px;z-index:3}
+.tools{background:#ffffffeb;border:1px solid var(--line);border-radius:var(--r-l);padding:15px;box-shadow:var(--sh-m);backdrop-filter:blur(14px);position:sticky;top:10px;z-index:30;transition:box-shadow .3s,transform .3s}
+.tools.stuck{box-shadow:var(--sh-l)}
+.search{height:52px;display:flex;align-items:center;gap:10px;background:#f5f8f9;border:1px solid #e5edef;border-radius:12px;padding:0 15px;transition:.2s var(--ease)}
+.search:focus-within{background:#fff;border-color:#bfe4de;box-shadow:0 0 0 4px #28b7a51a}
+.search svg{width:18px;height:18px;color:#169b8c;flex:none}
+.search input{border:0;outline:0;background:transparent;flex:1;min-width:0;font:600 13px Cairo;color:var(--ink)}
+.search input::placeholder{color:#8fa3b0;font-weight:600}
+.kbd{font:700 9px Manrope;color:#9aabb6;border:1px solid #e0e9ec;border-radius:5px;padding:2px 5px;background:#fff}
+.filters{display:flex;gap:8px;overflow:auto;padding-top:13px;scrollbar-width:none}.filters::-webkit-scrollbar,.types::-webkit-scrollbar{display:none}
+.filter{white-space:nowrap;border:1px solid #e2ebee;background:#fff;color:#647887;border-radius:25px;padding:8px 14px;font:700 11.5px Cairo;cursor:pointer;transition:.22s var(--ease);display:flex;align-items:center;gap:6px}
+.filter b{font:800 9.5px Manrope;background:#eef3f5;color:#7c909d;border-radius:10px;padding:1px 6px;transition:.22s}
+.filter:hover{border-color:#c9dcdf;color:var(--navy);transform:translateY(-1px)}
+.filter.active{background:var(--navy);color:#fff;border-color:var(--navy);box-shadow:0 8px 18px #081d3033}
+.filter.active b{background:#ffffff26;color:#fff}
+.types{display:flex;gap:7px;overflow:auto;padding-top:12px;margin-top:12px;border-top:1px dashed #e7eff0;align-items:center}
+.types .lbl{font:800 9.5px Manrope,Cairo;letter-spacing:1.2px;color:#9aabb6;margin-inline-end:3px;flex:none}
+.type{white-space:nowrap;border:1px solid #e2ebee;background:#fbfdfd;color:#6a7d8b;border-radius:20px;padding:5px 12px;font:700 10.5px Cairo;cursor:pointer;transition:.2s var(--ease);display:flex;align-items:center;gap:5px}
+.type:hover{color:var(--navy);border-color:#cfe0e3}
+.type.active{background:#eaf5f3;border-color:#bfe4de;color:#0b6f66;font-weight:800}
+.type svg{width:12px;height:12px}
+.heading{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;margin:32px 0 16px}
+.heading small{font:800 9.5px Manrope;letter-spacing:2.4px;color:#169b8c}
+.heading h2{margin:4px 0 0;color:var(--navy);font-size:23px;font-weight:900;letter-spacing:-.3px}
+.count{background:#e6eff1;color:#587080;border-radius:20px;padding:6px 12px;font-size:11px;font-weight:800;white-space:nowrap}
+/* ---------- cards ---------- */
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r-l);overflow:hidden;box-shadow:var(--sh-s);transition:transform .3s var(--ease),box-shadow .3s var(--ease),border-color .3s;display:flex;flex-direction:column;opacity:0;transform:translateY(14px)}
+.card.in{opacity:1;transform:none;transition:opacity .5s var(--ease),transform .5s var(--ease),box-shadow .3s var(--ease),border-color .3s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--sh-m);border-color:#d3e6e6}
+.photo{height:172px;position:relative;overflow:hidden;background:#0b2e47}
+.photo svg{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:0;transition:transform .6s var(--ease)}
+.photo img.cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;z-index:1;transition:transform .7s var(--ease)}
+.card:hover .photo svg,.card:hover .photo img.cover{transform:scale(1.05)}
+.photo::after{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(to top,#04202cb8 0%,transparent 58%);pointer-events:none}
+.tag{position:absolute;z-index:3;top:12px;inset-inline-end:12px;background:#04202ccc;color:#fff;border-radius:20px;padding:5px 11px;font-size:10px;font-weight:800;backdrop-filter:blur(6px);border:1px solid #ffffff1f;z-index:2}
+.soonBadge{position:absolute;z-index:3;bottom:12px;inset-inline-start:12px;background:#ffe2b8;color:#7c4a00;border-radius:20px;padding:4px 11px;font-size:9.5px;font-weight:900;z-index:2}
+.kindIcons{position:absolute;bottom:12px;inset-inline-end:12px;display:flex;gap:5px;z-index:3}
+.kindIcons i{width:22px;height:22px;border-radius:7px;background:#ffffff26;border:1px solid #ffffff2e;display:grid;place-items:center;color:#e9fbf7;font-style:normal;backdrop-filter:blur(4px)}
+.kindIcons svg{width:11px;height:11px}
+.body{padding:17px;display:flex;flex-direction:column;flex:1}
+.body small.kicker{font:800 8.5px Manrope;letter-spacing:1.6px;color:#169b8c}
+.body h3{margin:6px 0 6px;color:var(--navy);font-size:15.5px;font-weight:800;line-height:1.45}
+.body p{margin:0 0 12px;color:var(--muted);font-size:11.5px;min-height:52px;line-height:1.7}
+.stats{display:flex;flex-wrap:wrap;gap:6px;margin:auto 0 13px}
+.stats span{display:inline-flex;align-items:center;gap:4px;background:#f2f7f8;color:#5c7280;border-radius:8px;padding:4px 8px;font-size:10px;font-weight:700}
+.stats span svg{width:11px;height:11px;opacity:.75}
+.stats span.hit{background:#e7f6f3;color:#0b6f66}
+.stats span.load{color:#9aabb6;background:#f6fafb}
+.actions{display:flex;gap:8px}
+.actions a,.actions button{flex:1;text-align:center;text-decoration:none;border:0;border-radius:10px;padding:10px 6px;font:800 10.5px Cairo;cursor:pointer;transition:.2s var(--ease);display:flex;align-items:center;justify-content:center;gap:6px}
+.actions svg{width:12px;height:12px}
+.open{background:var(--navy);color:#fff}
+.open:hover{background:#0d3550;box-shadow:0 8px 18px #081d3033}
+.share{background:#eaf5f3;color:#126e68}
+.share:hover{background:#dcefec}
+/* ---------- panel ---------- */
+.panel{margin-top:24px;background:#fff;border:1px solid var(--line);border-radius:var(--r-l);padding:22px;display:none;box-shadow:var(--sh-s)}
+.panel.show{display:block;animation:panelIn .42s var(--ease) both}
+@keyframes panelIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.panelHead{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.back{border:0;background:#eaf5f3;color:#126e68;border-radius:10px;padding:9px 15px;font:800 11px Cairo;cursor:pointer;transition:.2s var(--ease);display:inline-flex;align-items:center;gap:7px}
+.back:hover{background:#dcefec;transform:translateX(3px)}
+[dir=ltr] .back:hover{transform:translateX(-3px)}
+.back svg{width:12px;height:12px}
+.shareBtn{border:1px solid #d9ebe8;background:#fff;color:#126e68;border-radius:10px;padding:9px 15px;font:800 11px Cairo;cursor:pointer;white-space:nowrap;transition:.2s var(--ease);display:inline-flex;align-items:center;gap:7px}
+.shareBtn:hover{background:#f2faf9;border-color:#bfe4de}
+.shareBtn svg{width:13px;height:13px}
+.panelTitleRow{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:14px}
+.panel h2{margin:0;color:var(--navy);font-size:24px;font-weight:900;letter-spacing:-.4px}
+.panelIntro{margin:6px 0 0;color:var(--muted);font-size:12px;max-width:640px}
+.panelStats{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}
+.panelStats span{display:inline-flex;align-items:center;gap:5px;background:#f2f7f8;color:#5c7280;border-radius:8px;padding:5px 10px;font-size:10.5px;font-weight:700;white-space:nowrap}
+.section{margin-top:26px}
+.section h3{font-size:14.5px;color:var(--navy);border-bottom:1px solid #e7eff0;padding-bottom:9px;display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0 0 13px;font-weight:800}
+.sectionCount{background:#eef5f4;color:#2c7d76;border-radius:20px;padding:2px 9px;font:800 9.5px Manrope}
+.fileGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.file{border:1px solid #e6edef;border-radius:13px;padding:13px;background:#fbfdfd;min-width:0;transition:.24s var(--ease);display:flex;flex-direction:column;position:relative}
+.file:hover{border-color:#cfe4e2;background:#fff;box-shadow:var(--sh-s);transform:translateY(-2px)}
+.fileTop{display:flex;align-items:flex-start;gap:9px;margin-bottom:7px}
+.fileIcon{width:30px;height:30px;border-radius:9px;background:#eaf5f3;color:#0f8d80;display:grid;place-items:center;flex:none}
+.fileIcon svg{width:15px;height:15px}
+.file strong{display:block;font-size:12px;overflow-wrap:anywhere;color:var(--ink);line-height:1.55;font-weight:700}
+.file small{display:block;color:var(--muted);font-size:10px;margin:0 0 6px}
+.file .path{display:flex;align-items:center;gap:4px;color:#9aabb6;font-size:9.5px;margin:0 0 9px;overflow-wrap:anywhere}
+.file .path svg{width:10px;height:10px;flex:none}
+.file a{display:inline-flex;align-items:center;gap:5px;color:#087c73;font-size:11px;font-weight:800;text-decoration:none;margin-top:auto}
+.file a:hover{color:#0b6f66}
+.file a svg{width:11px;height:11px}
+.mediaItem{border:1px solid #e6edef;border-radius:13px;overflow:hidden;background:#fbfdfd;transition:.24s var(--ease);display:flex;flex-direction:column}
+.mediaItem:hover{border-color:#cfe4e2;box-shadow:var(--sh-s);transform:translateY(-2px)}
+.thumb{position:relative;height:158px;background:linear-gradient(135deg,#0b2e47,#10616a);display:block;width:100%;border:0;padding:0;overflow:hidden;cursor:zoom-in}
+.thumb.press{cursor:pointer}
+.thumb img{width:100%;height:158px;object-fit:cover;display:block;transition:transform .6s var(--ease);opacity:0}
+.thumb img.ok{opacity:1}
+.mediaItem:hover .thumb img{transform:scale(1.06)}
+.thumb .play{position:absolute;inset:0;display:grid;place-items:center;background:#04202c3d;transition:background .25s}
+.mediaItem:hover .thumb .play{background:#04202c2a}
+.thumb .play i{width:48px;height:48px;border-radius:50%;background:#fffffff2;color:#0b3a4a;display:grid;place-items:center;font-size:15px;font-style:normal;padding-inline-start:3px;box-shadow:0 8px 24px #00151f4d;transition:transform .25s var(--ease)}
+.thumb:hover .play i{transform:scale(1.09)}
+.thumb .dur{position:absolute;bottom:8px;inset-inline-end:8px;background:#04202cd9;color:#fff;border-radius:6px;padding:2px 7px;font:800 9px Manrope}
+.mediaItem iframe{width:100%;height:220px;border:0;display:block;background:#0b1e2a}
+.mediaItem .meta{padding:10px 11px;font-size:11px;overflow-wrap:anywhere}
+.mediaItem .meta b{display:block;font-size:11px;color:var(--ink);font-weight:700}
+.mediaItem .meta span{color:var(--muted);font-size:9.5px;display:flex;gap:5px;align-items:center;margin-top:1px}
+.mediaItem .meta a{color:#087c73;font-size:10px;font-weight:800;text-decoration:none;display:inline-block;margin-top:5px}
+.status{padding:13px;background:#f5f8f9;border-radius:11px;color:#647887;font-size:11.5px;margin:12px 0;display:flex;align-items:center;gap:9px}
+.status[hidden]{display:none}
+.status.error{background:#fff2f0;color:#a13c30}
+.status a{color:#087c73;font-weight:800}
+.soonBox{margin-top:20px;padding:26px;border:1px dashed #d8e6e8;border-radius:15px;background:linear-gradient(160deg,#fbfdfd,#f4f9f9);text-align:center}
+.soonBox .ico{width:52px;height:52px;border-radius:16px;background:#eaf5f3;color:#0f8d80;display:grid;place-items:center;margin:0 auto 12px}
+.soonBox .ico svg{width:24px;height:24px}
+.soonBox b{display:block;color:var(--navy);font-size:14px}
+.soonBox p{color:var(--muted);font-size:11.5px;margin:6px auto 14px;max-width:420px}
+.soonBox a{display:inline-flex;align-items:center;gap:6px;background:#eaf5f3;color:#126e68;text-decoration:none;border-radius:10px;padding:9px 16px;font:800 11px Cairo}
+.empty{display:none;text-align:center;padding:44px 30px;background:#fff;border-radius:var(--r-l);color:var(--muted);border:1px solid var(--line)}
+.empty .ico{width:54px;height:54px;border-radius:16px;background:#f0f6f7;color:#8fa3b0;display:grid;place-items:center;margin:0 auto 12px}
+.empty .ico svg{width:24px;height:24px}
+.empty b{display:block;color:var(--navy);font-size:14px;margin-bottom:4px}
+.empty span{font-size:11.5px}
+.note{margin-top:32px;padding:20px 22px;background:linear-gradient(110deg,#fff,#f1f8f7);border:1px solid #e1ebed;border-radius:var(--r-l);display:flex;gap:14px;align-items:flex-start}
+.note .ico{width:38px;height:38px;border-radius:11px;background:#e7f6f3;color:#0f8d80;display:grid;place-items:center;flex:none}
+.note .ico svg{width:18px;height:18px}
+.note b{display:block;color:var(--navy);font-size:13px}
+.note span{color:var(--muted);font-size:11.5px}
+footer{background:var(--deep);color:#9eb2bd;padding:26px 0;font-size:10.5px;position:relative;z-index:1}
+footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center}
+footer b{font:800 12px Manrope;letter-spacing:1.2px;color:#dff6f1}
+/* ---------- lightbox ---------- */
+.lb{position:fixed;inset:0;z-index:80;background:#04121de8;backdrop-filter:blur(10px);display:none;padding:24px;overflow:auto}
+.lb.show{display:grid;place-items:center;animation:fadeIn .28s var(--ease)}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.lbBox{max-width:min(980px,96vw);width:100%;background:#0b1e2a;border:1px solid #ffffff1f;border-radius:18px;overflow:hidden;box-shadow:var(--sh-l);animation:panelIn .3s var(--ease)}
+.lbBox .bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 15px;color:#cfe9e6;font-size:11.5px;font-weight:700;background:#0a2230}
+.lbBox .bar a{color:#8ff0de;text-decoration:none;font-weight:800;font-size:11px}
+.lbBox .bar button{border:0;background:#ffffff1a;color:#fff;width:30px;height:30px;border-radius:9px;cursor:pointer;font-size:16px;line-height:1}
+.lbBox img,.lbBox iframe{display:block;width:100%;max-height:76vh;object-fit:contain;background:#000;border:0}
+.lbBox iframe{height:76vh}
+.toast{position:fixed;inset-inline-start:50%;bottom:26px;transform:translate(-50%,18px);background:#08263c;color:#fff;padding:12px 20px;border-radius:13px;font:800 12px Cairo;opacity:0;pointer-events:none;transition:.3s var(--ease);z-index:90;max-width:88vw;text-align:center;box-shadow:var(--sh-l)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.spin{display:inline-block;width:12px;height:12px;border:2px solid #cfe0e3;border-top-color:#169b8c;border-radius:50%;animation:sp .7s linear infinite;flex:none}
+@keyframes sp{to{transform:rotate(360deg)}}
+.skel{display:inline-block;height:10px;border-radius:5px;background:linear-gradient(90deg,#eef3f5,#e3ecee,#eef3f5);background-size:200% 100%;animation:sh 1.3s linear infinite;width:56px}
+@keyframes sh{to{background-position:-200% 0}}
+@media(max-width:900px){.grid,.fileGrid{grid-template-columns:repeat(2,1fr)}.heroGrid{grid-template-columns:1fr;gap:8px}.art{height:180px;order:-1;transform:scale(.82)}h1{font-size:clamp(28px,7vw,42px)}}
+@media(max-width:620px){
+ .wrap{width:calc(100% - 28px)}.hero{padding:16px 0 88px}.heroGrid{padding-top:34px}.hero p.lead{font-size:12px}
+ .grid,.fileGrid{grid-template-columns:1fr;gap:13px}
+ .card{display:block}.photo{height:152px;min-height:0}
+ .body{padding:12px}.body h3{font-size:13.5px}.body p{font-size:10px;min-height:0;margin-bottom:9px}
+ .actions a,.actions button{font-size:9.5px;padding:8px 3px}.stats span{font-size:9px;padding:3px 6px}
+ .heading h2{font-size:19px}.panel{padding:15px}.panel h2{font-size:19px}
+ .tools{position:static;padding:12px}.kbd{display:none}.fileGrid{gap:10px}
+ .file{grid-column:1/-1}.mediaItem{grid-column:1/-1}
+ .lb{padding:10px}
+}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}.card{opacity:1;transform:none}}
+</style></head>
+<body>
+<header class="hero">
+<div class="glow a"></div><div class="glow b"></div>
+<div class="wrap">
+<nav class="nav">
+<a class="brand" href="#/" id="brand"><span class="mark">✦</span><span><strong>EXO. PORTFOLIO</strong><small>MEDICAL &amp; SCIENTIFIC</small></span></a>
+<button class="lang" id="lang" aria-label="Switch language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18M12 3c-2.5 2.7-2.5 15.3 0 18"/></svg><span id="langLabel">English</span></button>
+</nav>
+<div class="heroGrid">
+<section>
+<div class="eyebrow" id="eyebrow">منصة المنتجات الطبية والعلمية</div>
+<h1 id="title">اكتشف حلولنا الطبية<br><span class="grad">من مكان واحد</span></h1>
+<p class="lead" id="intro">كتالوج تفاعلي يجمع المنتجات والبروشورات والملفات العلمية حسب التخصص، لتسهيل الوصول إلى المعلومات ومشاركتها مع الأطباء.</p>
+<div class="heroActions">
+<a class="cta" href="#catalog" id="cta">استكشف الكتالوج <span class="ar">←</span></a>
+<div class="heroMeta" id="heroMeta"></div>
+</div>
+</section>
+<div class="art"><div class="orbit"></div><div class="orb"><div class="core"></div></div></div>
+</div>
+</div>
+</header>
+<main class="wrap" id="catalog">
+<section class="tools" id="tools">
+<label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" autocomplete="off" placeholder="ابحث باسم المنتج أو التخصص أو الملف..."><span class="kbd" id="kbdHint">/</span></label>
+<div class="filters" id="filters"></div>
+<div class="types" id="types"></div>
+</section>
+<div class="heading"><div><small>EXPLORE OUR PORTFOLIO</small><h2 id="sectionTitle">المنتجات والتخصصات</h2></div><span class="count" id="count">6 أقسام</span></div>
+<section class="grid" id="grid"></section>
+<div class="empty" id="empty"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div><b id="emptyTitle">لا توجد نتائج</b><span id="emptyText">جرّب كلمة بحث أخرى أو اختر تخصصًا مختلفًا.</span></div>
+<section class="panel" id="detail" aria-live="polite">
+<div class="panelHead">
+<button class="back" id="back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span id="backLabel">العودة للتخصصات</span></button>
+<button class="shareBtn" id="detailShare"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8.6 13.5 15.4 17M15.4 7 8.6 10.5"/><circle cx="18" cy="6" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="18" r="2.6"/></svg><span id="shareLabel">مشاركة القسم</span></button>
+</div>
+<div class="panelTitleRow"><div><h2 id="detailTitle"></h2><p class="panelIntro" id="detailIntro"></p><div class="panelStats" id="detailStats"></div></div></div>
+<div id="detailStatus" class="status" hidden></div>
+<div id="detailBody"></div>
+</section>
+<aside class="note"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M12 3 3 7.5l9 4.5 9-4.5L12 3Z"/><path d="M3 12.5 12 17l9-4.5"/><path d="M3 17 12 21.5 21 17"/></svg></div><div><b id="noteTitle">محتوى علمي وتسويقي في مكان واحد</b><span id="noteText">تصفح ملفات الأقسام وشارك المواد المطلوبة بسهولة.</span></div></aside>
+</main>
+<footer><div class="wrap"><b>EXO. PORTFOLIO</b><span id="foot">للاستخدام المهني من الأطباء والمختصين · © 2026</span></div></footer>
+<div class="lb" id="lb" role="dialog" aria-modal="true"><div class="lbBox"><div class="bar"><span id="lbName"></span><span style="display:flex;gap:10px;align-items:center"><a id="lbOpen" href="#" target="_blank" rel="noopener">فتح في Drive ↗</a><button id="lbClose" aria-label="إغلاق">✕</button></span></div><div id="lbBody"></div></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+/* =========================================================================
+   EXO. PORTFOLIO — single-file app
+   Drive access: public folders + API key restricted by HTTP referrer.
+   ========================================================================= */
+const API_KEY = "AIzaSyCfiDFMG7GtV6LzJtllYm-DnrEtjyiZ-0A";
+
+const SPECIALTIES = [
+ {cat:"derm", ar:"الجلدية والتجميل", en:"Dermatology & Aesthetics",
+  titleAr:"Cell HD Exo Smart Kit — الجلدية والتجميل", titleEn:"Cell HD Exo Smart Kit — Dermatology",
+  descAr:"ملفات علمية وتسويقية متخصصة في تطبيقات الإكسوزومات بمجال الجلدية والتجميل.",
+  descEn:"Scientific and marketing resources for exosome applications in dermatology and aesthetics.",
+  cover:"covers/dermatology.jpg", folderId:"1hMx9y-vaK3VUV3-Cr3G1uJr3IR4Tys8V"},
+ {cat:"gyn", ar:"النساء والتوليد", en:"Gynecology & Obstetrics",
+  titleAr:"Cell HD Exo Smart Kit — النساء والتوليد", titleEn:"Cell HD Exo Smart Kit — Gynecology",
+  descAr:"ملفات علمية وتسويقية عن تطبيقات الإكسوزومات في تخصص النساء والتوليد.",
+  descEn:"Scientific resources for exosome applications in gynecology and obstetrics.",
+  cover:"covers/gynecology.jpg", folderId:"1mDUqvdDQV7fE9RsRNpAJPslTnZEe1pez"},
+ {cat:"hair", ar:"الشعر", en:"Hair",
+  titleAr:"ملفات ومنتجات تخصص الشعر", titleEn:"Hair Specialty Resources",
+  descAr:"البروشورات والمواد العلمية ومعرض الوسائط الخاص بتخصص الشعر.",
+  descEn:"Brochures, scientific resources and media for the hair specialty.",
+  cover:"covers/hair.jpg", folderId:"1lH39EPdy45PmGGvCTp3_9TjAoW6QezjE"},
+ {cat:"ortho", ar:"العظام والمفاصل", en:"Orthopedics",
+  titleAr:"Cell HD Exo Smart Kit — العظام والمفاصل", titleEn:"Cell HD Exo Smart Kit — Orthopedics",
+  descAr:"ملفات المنتجات والبروشورات العلمية الخاصة بتطبيقات الإكسوزومات في العظام والمفاصل.",
+  descEn:"Product and scientific resources for exosome applications in orthopedics.",
+  cover:"covers/orthopedics.jpg", folderId:"18jv-Ki7jNN1a2xIuop01dzJycVFLMHGv"},
+ {cat:"skin", ar:"العناية بالبشرة", en:"Skincare",
+  titleAr:"مجموعة العناية بالبشرة", titleEn:"Professional Skincare Collection",
+  descAr:"ملفات منتجات العناية بالبشرة والبروشورات والمواد التعريفية الخاصة بها.",
+  descEn:"Product information and supporting resources for professional skincare.",
+  cover:"covers/skincare.jpg", folderId:"1qWtfNcjemaA0vWcmwjT0dcWtvjQ16exC"},
+ {cat:"vascular", ar:"الأوعية الدموية", en:"Vascular",
+  titleAr:"Cell HD Exo Smart Kit — الأوعية الدموية", titleEn:"Cell HD Exo Smart Kit — Vascular",
+  descAr:"ملفات علمية وتسويقية متخصصة في الأوعية الدموية وتطبيقات الطب التجديدي.",
+  descEn:"Scientific and marketing resources for vascular medicine and regenerative applications.",
+  cover:"covers/vascular.jpg", folderId:"1Pbe7M7BSYc2oUGGi5aGUF3PdhM5erx8n"}
+];
+
+const STR = {
+ ar:{ allCats:"كل التخصصات", typeLabel:"النوع", allTypes:"كل الأنواع", pdf:"PDF", photo:"صور", video:"فيديو", other:"ملفات أخرى",
+  files:"ملف", noFiles:"لا توجد ملفات", lastUp:"آخر تحديث", soon:"قريبًا", comingSoonTitle:"المحتوى قيد الإعداد",
+  comingSoonText:"هذا التخصص لسه بيتجهّز. الملفات هتظهر هنا أول ما تتضاف في مجلد Google Drive الخاص بيه.",
+  openFolder:"فتح مجلد Drive", open:"استعراض الملفات", share:"مشاركة", shareSection:"مشاركة القسم", shareWa:"واتساب",
+  back:"العودة للتخصصات", copied:"تم نسخ رابط القسم — جاهز للمشاركة", copyFail:"تعذّر النسخ",
+  secDocs:"الملفات والبروشورات", secPhotos:"الصور", secVideos:"الفيديو", secOther:"ملفات أخرى",
+  openFile:"فتح الملف", openDrive:"فتح في Drive", loading:"جارٍ تحميل ملفات Google Drive...", loaded:"تم تحميل المحتوى من Drive",
+  intro:"كل ملفات هذا التخصص من Google Drive: بروشورات وملفات علمية وصور وفيديو — اضغط على أي صورة لعرضها بالحجم الكامل.",
+  emptyT:"لا توجد نتائج", emptyX:"جرّب كلمة بحث أخرى أو اختر تخصصًا مختلفًا.", emptyIn:"لا يوجد ملف يطابق البحث في هذا القسم.",
+  searching:"جارٍ البحث في كل الأقسام...", counts:"قسم", matches:"مطابقة", of:"من", errPre:"تعذر تحميل الملفات من Drive: ",
+  errHint:"راجع صلاحية «Anyone with the link – Viewer» وتقييد مفتاح API على نطاق الموقع.",
+  keyMissing:"لازم تضيف مفتاح Google Drive API في مكان API_KEY أعلى الكود قبل تحميل الملفات.",
+  title:"اكتشف حلولنا الطبية<br><span class=\"grad\">من مكان واحد</span>", eyebrow:"منصة المنتجات الطبية والعلمية",
+  introHero:"كتالوج تفاعلي يجمع المنتجات والبروشورات والملفات العلمية حسب التخصص، لتسهيل الوصول إلى المعلومات ومشاركتها مع الأطباء.",
+  cta:"استكشف الكتالوج", sectionTitle:"المنتجات والتخصصات", noteT:"محتوى علمي وتسويقي في مكان واحد",
+  noteX:"تصفح ملفات الأقسام وشارك المواد المطلوبة بسهولة.", foot:"للاستخدام المهني من الأطباء والمختصين · © 2026",
+  searchPh:"ابحث باسم المنتج أو التخصص أو الملف...", langBtn:"English", catLabel:"تخصص", filesLabel:"ملف", lastLabel:"آخر تحديث",
+  kicker:"MEDICAL & SCIENTIFIC RESOURCE", shareText:"ملف ملفات" },
+ en:{ allCats:"All specialties", typeLabel:"Type", allTypes:"All types", pdf:"PDF", photo:"Photos", video:"Videos", other:"Other files",
+  files:"files", noFiles:"No files yet", lastUp:"Updated", soon:"Coming soon", comingSoonTitle:"Content in preparation",
+  comingSoonText:"This specialty is being prepared. Files appear here as soon as they are added to its Google Drive folder.",
+  openFolder:"Open Drive folder", open:"Browse files", share:"Share", shareSection:"Share specialty", shareWa:"WhatsApp",
+  back:"Back to specialties", copied:"Specialty link copied — ready to share", copyFail:"Could not copy",
+  secDocs:"Brochures & documents", secPhotos:"Photos", secVideos:"Videos", secOther:"Other files",
+  openFile:"Open file", openDrive:"Open in Drive", loading:"Loading Google Drive files...", loaded:"Drive content loaded",
+  intro:"Every file in this specialty, straight from Google Drive: brochures, scientific papers, photos and video. Tap any image to view it full size.",
+  emptyT:"No results", emptyX:"Try another search term or pick a different specialty.", emptyIn:"No file in this specialty matches your search.",
+  searching:"Searching all specialties...", counts:"specialties", matches:"matching", of:"of", errPre:"Could not load Drive files: ",
+  errHint:"Check the folder is shared as “Anyone with the link – Viewer” and the API key is restricted to this site.",
+  keyMissing:"Add your restricted Google Drive API key in the API_KEY setting at the top of this file.",
+  title:"Explore our medical<br><span class=\"grad\">portfolio in one place</span>", eyebrow:"MEDICAL & SCIENTIFIC PORTFOLIO",
+  introHero:"An interactive catalog of products, brochures and specialty resources for healthcare professionals.",
+  cta:"Explore the portfolio", sectionTitle:"Products & specialties", noteT:"Scientific and marketing resources in one place",
+  noteX:"Browse department files and share the resources you need with ease.", foot:"For professional use by physicians and specialists · © 2026",
+  searchPh:"Search products, specialties or files...", langBtn:"العربية", catLabel:"specialty", filesLabel:"files", lastLabel:"updated",
+  kicker:"MEDICAL & SCIENTIFIC RESOURCE", shareText:"" }
+};
+
+const state = { lang:"ar", cat:"all", type:"all", q:"", route:{view:"catalog", cat:null} };
+const $ = id => document.getElementById(id);
+const t = k => (STR[state.lang][k] !== undefined ? STR[state.lang][k] : k);
+const cache = new Map();
+const NICE = {derm:0,gyn:1,hair:2,ortho:3,skin:4,vascular:5};
+
+/* ---------------- utils ---------------- */
+function norm(s){return (s||"").toString().toLowerCase()
+  .replace(/[\u064B-\u0652\u0670\u0640]/g,"")
+  .replace(/[أإآ]/g,"ا").replace(/ة/g,"ه").replace(/ى/g,"ي")
+  .replace(/[_\-.]+/g," ").replace(/\s+/g," ").trim()}
+function fmtNum(n){ try{ return new Intl.NumberFormat(state.lang==="ar"?"ar-EG-u-nu-latn":"en-US").format(n) }catch(e){ return String(n) } }
+function fmtDate(iso){
+  if(!iso) return "";
+  try{ return new Intl.DateTimeFormat(state.lang==="ar"?"ar-EG-u-nu-latn":"en-GB",{day:"numeric",month:"short",year:"numeric"}).format(new Date(iso)) }
+  catch(e){ return iso.slice(0,10) }
+}
+function fmtSize(b){
+  if(!b) return "";
+  const n=Number(b), kb=n/1024, mb=kb/1024;
+  const u=state.lang==="ar"?["بايت","ك.ب","م.ب","ج.ب"]:["B","KB","MB","GB"];
+  if(mb>=1024) return (mb/1024).toFixed(1)+" "+u[3];
+  if(mb>=1) return mb.toFixed(mb>=10?0:1)+" "+u[2];
+  if(kb>=1) return Math.round(kb)+" "+u[1];
+  return n+" "+u[0];
+}
+function cleanName(name){
+  let n=(name||"").replace(/\.[a-z0-9]{2,5}$/i,"");
+  n=n.replace(/[_-]+/g," ").replace(/\s+/g," ").trim();
+  return n.length>78?n.slice(0,76)+"…":n;
+}
+function kindOf(f){
+  const mt=(f.mimeType||"").toLowerCase(), n=(f.name||"").toLowerCase();
+  if(mt.startsWith("video/")||/\.(mp4|mov|webm|m4v|avi|mkv|3gp)$/.test(n)) return "video";
+  if(mt.startsWith("image/")||/\.(jpe?g|png|gif|webp|heic|heif|bmp|tiff?)$/.test(n)) return "photo";
+  if(mt==="application/pdf"||n.endsWith(".pdf")) return "pdf";
+  return "other";
+}
+function esc(s){return (s||"").toString().replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function thumb(id,sz){return "https://drive.google.com/thumbnail?id="+id+"&sz="+sz}
+function toast(msg){const el=$("toast");el.textContent=msg;el.classList.add("show");clearTimeout(toast._t);toast._t=setTimeout(()=>el.classList.remove("show"),2600)}
+
+/* ---------------- icons ---------------- */
+const ICO = {
+ file:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/></svg>',
+ image:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="9" cy="10" r="1.8"/><path d="m4 18 5-4.5 4 3 3-2.5 4 4"/></svg>',
+ video:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="12" height="12" rx="2.5"/><path d="m15 12 6-3.5v7Z"/></svg>',
+ clock:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg>',
+ layers:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 7.5l9 4.5 9-4.5L12 3Z"/><path d="M3 12.5 12 17l9-4.5"/></svg>',
+ folder:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5A2.5 2.5 0 0 1 5.5 5H9l2 2.5h7.5A2.5 2.5 0 0 1 21 10v7a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17Z"/></svg>',
+ share:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8.6 13.5 15.4 17M15.4 7 8.6 10.5"/><circle cx="18" cy="6" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="18" r="2.6"/></svg>',
+ wa:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .1-1.6-.1a12 12 0 0 1-5.8-5.1c-.4-.7-.9-1.6-.9-2.3 0-.7.4-1.4.7-1.7.2-.2.4-.3.6-.3h.5c.2 0 .4 0 .5.4l.7 1.7c.1.2 0 .4-.1.5l-.3.4c-.1.2-.3.3-.1.6a8 8 0 0 0 3.5 3c.3.1.4.1.6-.1l.7-.8c.2-.2.3-.2.5-.1l1.6.8c.2.1.4.2.4.3.1.2.1.7-.1 1.2Z"/></svg>',
+ ext:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v4.5A2.5 2.5 0 0 1 15.5 21h-9A2.5 2.5 0 0 1 4 18.5v-9A2.5 2.5 0 0 1 6.5 7H11"/></svg>',
+ play:'▶'
+};
+
+/* ---------------- Drive ---------------- */
+const FIELDS = "nextPageToken,files(id,name,mimeType,size,modifiedTime,webViewLink,thumbnailLink)";
+async function listFolder(folderId){
+  let out=[], token="";
+  do{
+    const u = new URL("https://www.googleapis.com/drive/v3/files");
+    u.searchParams.set("q", "'"+folderId+"' in parents and trashed = false");
+    u.searchParams.set("fields", FIELDS);
+    u.searchParams.set("pageSize","1000");
+    u.searchParams.set("key", API_KEY);
+    u.searchParams.set("supportsAllDrives","true");
+    u.searchParams.set("includeItemsFromAllDrives","true");
+    if(token) u.searchParams.set("pageToken", token);
+    const r = await fetch(u.toString(), {cache:"no-store"});
+    if(!r.ok){
+      let msg = "Drive API "+r.status;
+      try{ const e = await r.json(); if(e && e.error && e.error.message) msg = e.error.message; }catch(_){}
+      const err = new Error(msg); err.status = r.status; throw err;
+    }
+    const j = await r.json();
+    out = out.concat(j.files || []);
+    token = j.nextPageToken || "";
+  } while(token);
+  return out;
+}
+async function walk(id, path, depth, out, seen){
+  if(depth > 5 || seen.has(id)) return;
+  seen.add(id);
+  const kids = await listFolder(id);
+  const subs = [];
+  for(const k of kids){
+    if(k.mimeType === "application/vnd.google-apps.folder") subs.push(k);
+    else out.push({ id:k.id, name:k.name, mimeType:k.mimeType, size:k.size, modifiedTime:k.modifiedTime,
+                    thumbnailLink:k.thumbnailLink, webViewLink:k.webViewLink, path:path });
+  }
+  await Promise.all(subs.map(s => walk(s.id, path ? path+" / "+s.name : s.name, depth+1, out, seen)));
+}
+function loadSpec(sp){
+  if(!cache.has(sp.cat)){
+    const p = (async () => {
+      if(!API_KEY || API_KEY.indexOf("PASTE_") === 0) throw new Error("NO_KEY");
+      const files = [];
+      await walk(sp.folderId, "", 0, files, new Set());
+      files.forEach(f => { f.kind = kindOf(f); });
+      files.sort((a,b) => {
+        const ka=["pdf","photo","video","other"].indexOf(a.kind), kb=["pdf","photo","video","other"].indexOf(b.kind);
+        if(ka !== kb) return ka-kb;
+        return norm(a.name).localeCompare(norm(b.name), "ar");
+      });
+      const counts = {pdf:0,photo:0,video:0,other:0};
+      let latest = "";
+      files.forEach(f => { counts[f.kind]++; if(f.modifiedTime && f.modifiedTime > latest) latest = f.modifiedTime; });
+      return { files, counts, latest, total:files.length };
+    })();
+    cache.set(sp.cat, p);
+    p.catch(() => cache.delete(sp.cat));
+  }
+  return cache.get(sp.cat);
+}
+
+/* ---------------- cover art (fallback / placeholder, no external images) ---------------- */
+function artMarkup(cat, shapes){
+  const g = "g_"+cat;
+  return '<defs><linearGradient id="'+g+'" x1="0" y1="0" x2="1" y2="1">'+
+    '<stop offset="0" stop-color="#061f2e"/><stop offset=".5" stop-color="#0c3d52"/><stop offset="1" stop-color="#0f5f68"/></linearGradient>'+
+    '<radialGradient id="'+g+'r" cx=".28" cy=".18" r=".85"><stop offset="0" stop-color="#5ff0d9" stop-opacity=".33"/>'+
+    '<stop offset="1" stop-color="#5ff0d9" stop-opacity="0"/></radialGradient></defs>'+
+    '<rect width="400" height="220" fill="url(#'+g+')"/><rect width="400" height="220" fill="url(#'+g+'r)"/>'+
+    '<g fill="none" stroke="#a5eadc" stroke-opacity=".15"><circle cx="318" cy="30" r="62"/><circle cx="318" cy="30" r="104"/><circle cx="52" cy="196" r="46"/></g>'+
+    '<g fill="none" stroke="#8ff0de" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".92">'+shapes+'</g>';
+}
+const ART = {
+ derm: artMarkup("derm", '<path d="M200 62c17 21 27 35 27 48a27 27 0 0 1-54 0c0-13 10-27 27-48Z"/>'+
+   '<path d="M250 84c8 10 13 17 13 23a13 13 0 0 1-26 0c0-6 5-13 13-23Z" stroke-opacity=".62"/>'+
+   '<path d="M152 98c6 8 10 13 10 18a10 10 0 0 1-20 0c0-5 4-10 10-18Z" stroke-opacity=".5"/>'+
+   '<path d="M128 60h14M135 53v14" stroke-opacity=".55"/>'),
+ gyn: artMarkup("gyn", '<path d="M200 148c-24-18-40-33-40-51a21 21 0 0 1 40-11 21 21 0 0 1 40 11c0 18-16 33-40 51Z"/>'+
+   '<circle cx="200" cy="56" r="9" stroke-opacity=".6"/>'+
+   '<path d="M148 168h104" stroke-opacity=".35"/>'),
+ hair: artMarkup("hair", '<path d="M160 40c-14 24 14 40 0 64s14 40 0 64"/>'+
+   '<path d="M200 34c-14 26 14 42 0 68s14 42 0 68"/>'+
+   '<path d="M240 40c-14 24 14 40 0 64s14 40 0 64"/>'+
+   '<circle cx="200" cy="196" r="4" fill="#8ff0de" stroke="none"/>'),
+ ortho: artMarkup("ortho", '<circle cx="200" cy="110" r="17"/>'+
+   '<path d="M188 98 162 68M212 122l26 30" stroke-width="9"/>'+
+   '<circle cx="156" cy="60" r="8" stroke-width="3"/><circle cx="244" cy="160" r="8" stroke-width="3"/>'+
+   '<path d="M126 110h34M240 110h34" stroke-opacity=".35"/>'),
+ skin: artMarkup("skin", '<rect x="176" y="92" width="48" height="82" rx="16"/>'+
+   '<path d="M200 92V68"/><rect x="184" y="50" width="32" height="18" rx="7"/>'+
+   '<path d="M252 118c7 9 11 15 11 21a11 11 0 0 1-22 0c0-6 4-12 11-21Z" stroke-opacity=".6"/>'+
+   '<path d="M148 132c6 8 9 12 9 17a9 9 0 0 1-18 0c0-5 3-9 9-17Z" stroke-opacity=".45"/>'),
+ vascular: artMarkup("vascular", '<path d="M200 186V118" stroke-width="4"/>'+
+   '<path d="M200 118 168 84M200 118l34-30" stroke-width="3.4"/>'+
+   '<path d="M168 84 154 56M168 84l-24-4M234 88l16-26M234 88l24-2" stroke-width="2.4" stroke-opacity=".8"/>'+
+   '<circle cx="200" cy="118" r="6" fill="#8ff0de" stroke="none"/>')
+};
+function coverLayer(sp){
+  return '<svg viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'+(ART[sp.cat]||ART.derm)+'</svg>'+
+   (sp.cover ? '<img class="cover" src="'+esc(sp.cover)+'" alt="" loading="lazy" onerror="this.remove()">' : "");
+}
+
+/* ---------------- catalog ---------------- */
+const DATA = {};
+let firstPaint = true;
+
+function kindIcons(d){
+  if(!d) return "";
+  let h = "";
+  if(d.counts.pdf) h += "<i>"+ICO.file+"</i>";
+  if(d.counts.photo) h += "<i>"+ICO.image+"</i>";
+  if(d.counts.video) h += "<i>"+ICO.video+"</i>";
+  return h ? '<div class="kindIcons">'+h+"</div>" : "";
+}
+function statsHTML(d){
+  if(!d) return '<span class="load"><span class="spin"></span></span>';
+  if(!d.total) return '<span class="load">'+t("noFiles")+"</span>";
+  return '<span>'+ICO.layers+fmtNum(d.total)+" "+t("files")+"</span>"+
+         (d.latest ? '<span>'+ICO.clock+t("lastUp")+" "+fmtDate(d.latest)+"</span>" : "");
+}
+function cardHTML(sp){
+  const d = DATA[sp.cat];
+  const soon = d && d.total === 0;
+  return '<article class="card" data-card="'+sp.cat+'">'+
+    '<div class="photo">'+coverLayer(sp)+
+      '<span class="tag">'+esc(state.lang==="ar"?sp.ar:sp.en)+"</span>"+
+      kindIcons(d)+
+      (soon ? '<span class="soonBadge">'+t("soon")+"</span>" : "")+
+    "</div>"+
+    '<div class="body"><small class="kicker">'+t("kicker")+"</small>"+
+      "<h3>"+esc(state.lang==="ar"?sp.titleAr:sp.titleEn)+"</h3>"+
+      "<p>"+esc(state.lang==="ar"?sp.descAr:sp.descEn)+"</p>"+
+      '<div class="stats" data-stats="'+sp.cat+'">'+statsHTML(d)+"</div>"+
+      '<div class="actions">'+
+        '<button class="open" data-open="'+sp.cat+'">'+t("open")+"</button>"+
+        '<button class="share" data-share="'+sp.cat+'" aria-label="'+t("share")+'">'+ICO.share+t("share")+"</button>"+
+      "</div></div></article>";
+}
+function specState(sp){
+  const d = DATA[sp.cat] || null;
+  const q = norm(state.q);
+  const metaHit = !q || norm([sp.ar,sp.en,sp.titleAr,sp.titleEn,sp.descAr,sp.descEn].join(" ")).indexOf(q) >= 0;
+  let fileHits = 0;
+  if(q && d) fileHits = d.files.filter(f => norm(f.name).indexOf(q) >= 0).length;
+  const typeOk = state.type === "all" || !d || (d.counts[state.type] || 0) > 0;
+  const catOk = state.cat === "all" || sp.cat === state.cat;
+  return { d, metaHit, fileHits, typeOk, catOk, show: catOk && typeOk && (metaHit || fileHits > 0) };
+}
+function applyFilters(){
+  let shown = 0;
+  SPECIALTIES.forEach(sp => {
+    const card = document.querySelector('[data-card="'+sp.cat+'"]');
+    if(!card) return;
+    const s = specState(sp);
+    card.style.display = s.show ? "" : "none";
+    if(s.show) shown++;
+    const st = card.querySelector("[data-stats]");
+    if(st){
+      st.innerHTML = statsHTML(s.d) + (s.fileHits ? '<span class="hit">'+fmtNum(s.fileHits)+" "+t("matches")+"</span>" : "");
+    }
+    const ic = card.querySelector(".kindIcons");
+    if(ic) ic.outerHTML = kindIcons(s.d);
+    const tag = card.querySelector(".tag");
+    if(tag) tag.textContent = state.lang === "ar" ? sp.ar : sp.en;
+  });
+  const tot = SPECIALTIES.length;
+  $("count").textContent = state.lang === "ar"
+    ? (shown === tot ? fmtNum(shown)+" أقسام" : fmtNum(shown)+" من "+fmtNum(tot)+" أقسام")
+    : (shown === tot ? fmtNum(shown)+" specialties" : fmtNum(shown)+" of "+fmtNum(tot)+" specialties");
+  $("grid").style.display = shown ? "grid" : "none";
+  $("empty").style.display = shown ? "none" : "block";
+  $("emptyTitle").textContent = t("emptyT");
+  $("emptyText").textContent = state.q || state.cat !== "all" || state.type !== "all" ? t("emptyX") : t("emptyX");
+}
+function renderCatalog(){
+  $("grid").innerHTML = SPECIALTIES.map(cardHTML).join("");
+  applyFilters();
+  const cards = $("grid").querySelectorAll(".card");
+  if(firstPaint){
+    firstPaint = false;
+    const io = "IntersectionObserver" in window ? new IntersectionObserver((ents) => {
+      ents.forEach((e, i) => { if(e.isIntersecting){ const el = e.target; setTimeout(() => el.classList.add("in"), i*55); io.unobserve(el); } });
+    }, {rootMargin:"0px 0px -8% 0px"}) : null;
+    cards.forEach(c => io ? io.observe(c) : c.classList.add("in"));
+    setTimeout(() => cards.forEach(c => c.classList.add("in")), 900);
+  } else {
+    cards.forEach(c => c.classList.add("in"));
+  }
+  SPECIALTIES.forEach(sp => {
+    if(DATA[sp.cat]) return;
+    loadSpec(sp).then(d => { DATA[sp.cat] = d; applyFilters(); updateHero(); })
+      .catch(err => { DATA[sp.cat] = {files:[], counts:{pdf:0,photo:0,video:0,other:0}, latest:"", total:0, error:err}; applyFilters(); });
+  });
+}
+function updateHero(){
+  const loaded = SPECIALTIES.filter(sp => DATA[sp.cat] && !DATA[sp.cat].error).length;
+  if(!loaded) return;
+  const files = SPECIALTIES.reduce((n, sp) => n + ((DATA[sp.cat] && DATA[sp.cat].total) || 0), 0);
+  $("heroMeta").innerHTML = "<div><b>"+fmtNum(SPECIALTIES.length)+"</b>"+(state.lang==="ar"?"قسم":"specialties")+"</div>"+
+    "<div><b>"+(loaded === SPECIALTIES.length ? fmtNum(files) : "…")+"</b>"+(state.lang==="ar"?"ملف":"files")+"</div>";
+}
+
+/* ---------------- panel ---------------- */
+function fileCard(f){
+  const isPdf = f.kind === "pdf";
+  const label = isPdf ? cleanName(f.name) : cleanName(f.name);
+  return '<div class="file">'+
+    '<div class="fileTop"><span class="fileIcon">'+(isPdf?ICO.file:ICO.layers)+"</span>"+
+      '<div><strong title="'+esc(f.name)+'">'+esc(label)+"</strong></div></div>"+
+    "<small>"+fmtSize(f.size)+"</small>"+
+    (f.path ? '<div class="path">'+ICO.folder+esc(f.path)+"</div>" : "")+
+    '<a href="'+esc(f.webViewLink || ("https://drive.google.com/file/d/"+f.id+"/view"))+'" target="_blank" rel="noopener">'+t("openFile")+ICO.ext+"</a>"+
+    "</div>";
+}
+function mediaCard(f, i){
+  const label = t(f.kind === "photo" ? "photo" : "video")+" "+String(i+1).padStart(2,"0");
+  const drive = esc(f.webViewLink || ("https://drive.google.com/file/d/"+f.id+"/view"));
+  const meta = '<div class="meta"><b>'+esc(label)+'</b><span>'+fmtSize(f.size)+(f.path ? " · "+esc(f.path) : "")+
+    '</span><a href="'+drive+'" target="_blank" rel="noopener">'+t("openDrive")+"</a></div>";
+  if(f.kind === "photo"){
+    return '<div class="mediaItem"><button class="thumb" type="button" data-photo="'+f.id+'" data-name="'+esc(f.name)+'" title="'+esc(f.name)+'">'+
+      '<img loading="lazy" src="'+thumb(f.id,600)+'" alt="'+esc(label)+'" onload="this.classList.add(\'ok\')" onerror="this.style.display=\'none\'">'+
+      "</button>"+meta+"</div>";
+  }
+  return '<div class="mediaItem"><button class="thumb press" type="button" data-video="'+f.id+'" data-name="'+esc(f.name)+'" title="'+esc(f.name)+'">'+
+    '<img loading="lazy" src="'+(f.thumbnailLink || thumb(f.id,640))+'" alt="'+esc(label)+'" onload="this.classList.add(\'ok\')" onerror="this.style.display=\'none\'">'+
+    '<span class="play"><i>▶</i></span></button>'+meta+"</div>";
+}
+function sectionHTML(title, items){
+  if(!items.length) return "";
+  return '<div class="section"><h3><span>'+title+'</span><span class="sectionCount">'+fmtNum(items.length)+"</span></h3>"+
+    '<div class="fileGrid">'+items.join("")+"</div></div>";
+}
+function renderPanel(cat){
+  const sp = SPECIALTIES.find(s => s.cat === cat);
+  if(!sp) return;
+  $("detailTitle").textContent = state.lang === "ar" ? sp.ar : sp.en;
+  $("detailIntro").textContent = state.lang === "ar" ? sp.descAr : sp.descEn;
+  $("backLabel").textContent = t("back");
+  $("shareLabel").textContent = t("shareSection");
+  document.title = (state.lang === "ar" ? sp.ar : sp.en)+" | EXO";
+  const d = DATA[sp.cat];
+  const body = $("detailBody");
+  const status = $("detailStatus");
+  if(!d){
+    status.hidden = false; status.className = "status";
+    status.innerHTML = '<span class="spin"></span><span>'+t("loading")+"</span>";
+    body.innerHTML = "";
+    $("detailStats").innerHTML = "";
+    loadSpec(sp).then(x => { DATA[sp.cat] = x; updateHero(); if(state.route.cat === sp.cat) renderPanel(sp.cat); })
+      .catch(err => {
+        const e = {files:[], counts:{pdf:0,photo:0,video:0,other:0}, latest:"", total:0, error:err};
+        DATA[sp.cat] = e;
+        status.hidden = false; status.className = "status error";
+        status.innerHTML = "<span>"+(err.message === "NO_KEY" ? t("keyMissing") : t("errPre")+esc(err.message)+" — "+t("errHint"))+"</span>";
+      });
+    return;
+  }
+  if(d.error){
+    status.hidden = false; status.className = "status error";
+    status.innerHTML = "<span>"+(d.error.message === "NO_KEY" ? t("keyMissing") : t("errPre")+esc(d.error.message)+" — "+t("errHint"))+"</span>";
+  } else if(d.total === 0){
+    status.hidden = true;
+    body.innerHTML = '<div class="soonBox"><div class="ico">'+ICO.folder+"</div><b>"+t("comingSoonTitle")+"</b><p>"+t("comingSoonText")+
+      '</p><a href="https://drive.google.com/drive/folders/'+sp.folderId+'" target="_blank" rel="noopener">'+t("openFolder")+ICO.ext+"</a></div>";
+    $("detailStats").innerHTML = '<span>'+ICO.clock+t("lastUp")+" — </span>";
+    return;
+  } else {
+    status.hidden = true;
+  }
+  $("detailStats").innerHTML = '<span>'+ICO.layers+fmtNum(d.total)+" "+t("files")+"</span>"+
+    '<span>'+ICO.file+fmtNum(d.counts.pdf)+" PDF</span>"+
+    (d.counts.photo ? '<span>'+ICO.image+fmtNum(d.counts.photo)+" "+t("photo")+"</span>" : "")+
+    (d.counts.video ? '<span>'+ICO.video+fmtNum(d.counts.video)+" "+t("video")+"</span>" : "")+
+    (d.latest ? '<span>'+ICO.clock+t("lastUp")+" "+fmtDate(d.latest)+"</span>" : "");
+  const q = norm(state.q);
+  const files = d.files.filter(f => (state.type === "all" || f.kind === state.type) && (!q || norm(f.name).indexOf(q) >= 0));
+  const pdfs = files.filter(f => f.kind === "pdf").map(fileCard);
+  const others = files.filter(f => f.kind === "other").map(fileCard);
+  let pi = 0, vi = 0;
+  const photos = [], videos = [];
+  files.forEach(f => { if(f.kind === "photo") photos.push(mediaCard(f, pi++)); else if(f.kind === "video") videos.push(mediaCard(f, vi++)); });
+  const html = sectionHTML(t("secDocs"), pdfs.concat(others)) + sectionHTML(t("secPhotos"), photos) + sectionHTML(t("secVideos"), videos);
+  body.innerHTML = html || '<div class="soonBox"><div class="ico">'+ICO.layers+"</div><b>"+t("emptyT")+"</b><p>"+t("emptyIn")+"</p></div>";
+}
+
+/* ---------------- router ---------------- */
+function parseRoute(){
+  const raw = decodeURIComponent((location.hash || "").replace(/^#\/?/, "")).toLowerCase();
+  const sp = SPECIALTIES.find(s => s.cat === raw);
+  return sp ? {view:"specialty", cat:sp.cat} : {view:"catalog", cat:null};
+}
+function renderRoute(scroll){
+  const r = parseRoute();
+  const changed = r.view !== state.route.view || r.cat !== state.route.cat;
+  state.route = r;
+  const heading = document.querySelector(".heading");
+  if(r.view === "specialty"){
+    $("grid").style.display = "none"; $("empty").style.display = "none";
+    heading.style.display = "none"; $("filters").style.display = "none";
+    $("detail").classList.add("show");
+    renderPanel(r.cat);
+  } else {
+    $("detail").classList.remove("show");
+    heading.style.display = "flex"; $("filters").style.display = "flex";
+    document.title = "EXO | Medical Portfolio";
+    renderCatalog();
+  }
+  if(changed && scroll) scrollToTools();
+}
+function scrollToTools(){
+  const y = $("tools").getBoundingClientRect().top + window.pageYOffset - 14;
+  window.scrollTo({top:y, behavior:"smooth"});
+}
+function goSpecialty(cat){
+  const target = "#/"+cat;
+  if(location.hash === target){ renderRoute(true); return; }
+  location.hash = target;
+}
+function goCatalog(){
+  if(location.hash === "#/" || location.hash === "" || location.hash === "#"){ renderRoute(true); return; }
+  location.hash = "#/";
+}
+
+/* ---------------- share ---------------- */
+function shareLink(cat){
+  const base = (location.origin && location.origin !== "null") ? location.origin + location.pathname : location.href.split("#")[0];
+  return base + (cat ? "#/"+cat : "#/");
+}
+function copyText(txt){
+  return new Promise((res, rej) => {
+    if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(res, () => rej());
+    else {
+      const ta = document.createElement("textarea");
+      ta.value = txt; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      let ok = false; try { ok = document.execCommand("copy"); } catch(e){ ok = false; }
+      ta.remove(); ok ? res() : rej();
+    }
+  });
+}
+async function share(cat){
+  const sp = SPECIALTIES.find(s => s.cat === cat);
+  const url = shareLink(cat);
+  const title = sp ? (state.lang === "ar" ? sp.ar : sp.en) : "EXO. PORTFOLIO";
+  const data = {title: title, text: title, url: url};
+  if(navigator.share){
+    try { await navigator.share(data); return; } catch(e){ if(e && e.name === "AbortError") return; }
+  }
+  try { await copyText(url); toast(t("copied")); }
+  catch(e){ window.open("https://wa.me/?text="+encodeURIComponent(title+" — "+url), "_blank", "noopener"); }
+}
+function shareWa(cat){
+  const sp = SPECIALTIES.find(s => s.cat === cat);
+  const url = shareLink(cat);
+  const title = sp ? (state.lang === "ar" ? sp.ar : sp.en) : "EXO. PORTFOLIO";
+  window.open("https://wa.me/?text="+encodeURIComponent(title+" — "+url), "_blank", "noopener");
+}
+
+/* ---------------- lightbox ---------------- */
+function openPhoto(id, name){
+  $("lbName").textContent = cleanName(name);
+  $("lbOpen").href = "https://drive.google.com/file/d/"+id+"/view";
+  $("lbBody").innerHTML = '<img src="'+thumb(id,1600)+'" alt="'+esc(name)+'">';
+  $("lb").classList.add("show"); document.body.style.overflow = "hidden";
+}
+function openVideo(id, name){
+  $("lbName").textContent = cleanName(name);
+  $("lbOpen").href = "https://drive.google.com/file/d/"+id+"/view";
+  $("lbBody").innerHTML = '<iframe src="https://drive.google.com/file/d/'+id+'/preview" allow="autoplay; encrypted-media" allowfullscreen title="'+esc(name)+'"></iframe>';
+  $("lb").classList.add("show"); document.body.style.overflow = "hidden";
+}
+function closeLb(){ $("lb").classList.remove("show"); $("lbBody").innerHTML = ""; document.body.style.overflow = ""; }
+
+/* ---------------- chrome (chips, language) ---------------- */
+const TYPES = [
+ {id:"all",   key:"allTypes", ico:""},
+ {id:"pdf",   key:"pdf",      ico:ICO.file},
+ {id:"photo", key:"photo",    ico:ICO.image},
+ {id:"video", key:"video",    ico:ICO.video}
+];
+function renderChips(){
+  const total = SPECIALTIES.length;
+  let h = '<button class="filter'+(state.cat==="all"?" active":"")+'" data-cat="all">'+t("allCats")+"<b>"+fmtNum(total)+"</b></button>";
+  SPECIALTIES.forEach(sp => {
+    const d = DATA[sp.cat];
+    h += '<button class="filter'+(state.cat===sp.cat?" active":"")+'" data-cat="'+sp.cat+'">'+
+      esc(state.lang==="ar"?sp.ar:sp.en)+(d ? "<b>"+fmtNum(d.total)+"</b>" : "")+"</button>";
+  });
+  $("filters").innerHTML = h;
+  $("types").innerHTML = '<span class="lbl">'+t("typeLabel")+"</span>" + TYPES.map(x =>
+    '<button class="type'+(state.type===x.id?" active":"")+'" data-type="'+x.id+'">'+(x.ico||"")+t(x.key)+"</button>").join("");
+}
+function applyLang(){
+  const ar = state.lang === "ar";
+  document.documentElement.lang = ar ? "ar" : "en";
+  document.documentElement.dir = ar ? "rtl" : "ltr";
+  $("langLabel").textContent = t("langBtn");
+  $("eyebrow").textContent = t("eyebrow");
+  $("title").innerHTML = t("title");
+  $("intro").textContent = t("introHero");
+  $("cta").innerHTML = t("cta")+' <span class="ar">'+(ar?"←":"→")+"</span>";
+  $("q").placeholder = t("searchPh");
+  $("sectionTitle").textContent = t("sectionTitle");
+  $("noteTitle").textContent = t("noteT");
+  $("noteText").textContent = t("noteX");
+  $("foot").textContent = t("foot");
+  $("backLabel").textContent = t("back");
+  $("shareLabel").textContent = t("shareSection");
+  renderChips();
+  updateHero();
+}
+
+/* ---------------- events ---------------- */
+$("lang").onclick = () => { state.lang = state.lang === "ar" ? "en" : "ar"; applyLang(); renderRoute(false); };
+$("brand").onclick = (e) => { e.preventDefault(); goCatalog(); };
+$("back").onclick = goCatalog;
+$("detailShare").onclick = () => share(state.route.cat);
+let qTimer = null;
+$("q").addEventListener("input", e => {
+  state.q = e.target.value.trim();
+  clearTimeout(qTimer);
+  qTimer = setTimeout(() => {
+    if(state.route.view === "specialty") renderPanel(state.route.cat);
+    else { applyFilters(); }
+  }, 130);
+});
+$("filters").addEventListener("click", e => {
+  const b = e.target.closest("[data-cat]"); if(!b) return;
+  state.cat = b.dataset.cat;
+  document.querySelectorAll(".filter").forEach(x => x.classList.toggle("active", x === b));
+  if(state.route.view === "specialty") goCatalog();
+  applyFilters();
+});
+$("types").addEventListener("click", e => {
+  const b = e.target.closest("[data-type]"); if(!b) return;
+  state.type = b.dataset.type;
+  document.querySelectorAll(".type").forEach(x => x.classList.toggle("active", x === b));
+  if(state.route.view === "specialty") renderPanel(state.route.cat);
+  else applyFilters();
+});
+$("grid").addEventListener("click", e => {
+  const o = e.target.closest("[data-open]"); if(o){ goSpecialty(o.dataset.open); return; }
+  const s = e.target.closest("[data-share]"); if(s){ share(s.dataset.share); return; }
+});
+$("detailBody").addEventListener("click", e => {
+  const p = e.target.closest("[data-photo]"); if(p){ openPhoto(p.dataset.photo, p.dataset.name || ""); return; }
+  const v = e.target.closest("[data-video]"); if(v){ openVideo(v.dataset.video, v.dataset.name || ""); return; }
+});
+$("lbClose").onclick = closeLb;
+$("lb").addEventListener("click", e => { if(e.target === $("lb")) closeLb(); });
+document.addEventListener("keydown", e => {
+  if(e.key === "Escape"){
+    if($("lb").classList.contains("show")) closeLb();
+    else if(state.route.view === "specialty") goCatalog();
+  }
+  if(e.key === "/" && document.activeElement !== $("q") && !e.ctrlKey && !e.metaKey){ e.preventDefault(); $("q").focus(); }
+});
+window.addEventListener("hashchange", () => renderRoute(true));
+window.addEventListener("scroll", () => {
+  $("tools").classList.toggle("stuck", $("tools").getBoundingClientRect().top <= 11);
+}, {passive:true});
+
+/* ---------------- boot ---------------- */
+applyLang();
+renderRoute(false);
+</script>
+</body></html>
