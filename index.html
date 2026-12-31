@@ -149,6 +149,21 @@ main{margin-top:-56px;position:relative;padding-bottom:64px;z-index:3}
 .file a{display:inline-flex;align-items:center;gap:5px;color:#087c73;font-size:11px;font-weight:800;text-decoration:none;margin-top:auto}
 .file a:hover{color:#0b6f66}
 .file a svg{width:11px;height:11px}
+/* ---------- pdf preview cards ---------- */
+.file.doc{padding:0;overflow:hidden;background:#fff}
+.docPrev{position:relative;height:236px;background:linear-gradient(150deg,#0b2e47,#10616a);overflow:hidden}
+.docPrev::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;box-shadow:inset 0 -28px 34px -24px #04202c80}
+.docShot{position:absolute;inset:0;z-index:1;width:100%;height:100%;object-fit:cover;object-position:top center;display:block;opacity:0;background:#fff;transition:opacity .45s var(--ease),transform .6s var(--ease)}
+.docShot.ok{opacity:1}
+.file.doc:hover .docShot{transform:scale(1.035)}
+.docFall{position:absolute;inset:0;z-index:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:#8ff0de}
+.docFall svg{width:28px;height:28px;opacity:.95}
+.docFall b{font:800 9.5px Manrope,Cairo;letter-spacing:2px;color:#cfe9e6}
+.docBadge{position:absolute;z-index:3;top:10px;inset-inline-start:10px;background:#04202cd9;color:#fff;border:1px solid #ffffff26;border-radius:7px;padding:3px 8px;font:800 9px Manrope;letter-spacing:.7px;backdrop-filter:blur(4px)}
+.docMeta{padding:12px 13px 13px;display:flex;flex-direction:column;flex:1;min-width:0}
+.docMeta strong{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-size:12px;line-height:1.55;color:var(--ink);font-weight:700;overflow-wrap:anywhere}
+.docMeta small{display:block;color:var(--muted);font-size:9.5px;margin:4px 0 9px;overflow-wrap:anywhere}
+.docMeta a{margin-top:auto}
 .mediaItem{border:1px solid #e6edef;border-radius:13px;overflow:hidden;background:#fbfdfd;transition:.24s var(--ease);display:flex;flex-direction:column}
 .mediaItem:hover{border-color:#cfe4e2;box-shadow:var(--sh-s);transform:translateY(-2px)}
 .thumb{position:relative;height:158px;background:linear-gradient(135deg,#0b2e47,#10616a);display:block;width:100%;border:0;padding:0;overflow:hidden;cursor:zoom-in}
@@ -215,6 +230,7 @@ footer b{font:800 12px Manrope;letter-spacing:1.2px;color:#dff6f1}
  .heading h2{font-size:19px}.panel{padding:15px}.panel h2{font-size:19px}
  .tools{position:static;padding:12px}.kbd{display:none}.fileGrid{gap:10px}
  .file{grid-column:1/-1}.mediaItem{grid-column:1/-1}
+ .docPrev{height:262px}
  .lb{padding:10px}
 }
 @media(prefers-reduced-motion:reduce){*{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}.card{opacity:1;transform:none}}
@@ -601,12 +617,40 @@ function updateHero(){
 }
 
 /* ---------------- panel ---------------- */
+function docShotSrc(f){
+  const tl = f.thumbnailLink || "";
+  if(tl) return tl.replace(/=[swh]\d+(-[a-z]+)?$/i, "=s800");
+  return thumb(f.id, "w800");
+}
+function docShotOk(img){ img.classList.add("ok"); }
+function docShotFail(img){
+  if(img.dataset.alt && img.dataset.stage !== "2"){
+    img.dataset.stage = "2";
+    img.src = img.dataset.alt;
+    return;
+  }
+  img.remove();
+}
+function docCard(f){
+  const label = cleanName(f.name);
+  const drive = esc(f.webViewLink || ("https://drive.google.com/file/d/"+f.id+"/view"));
+  return '<div class="file doc">'+
+    '<div class="docPrev">'+
+      '<div class="docFall">'+ICO.file+"<b>PDF</b></div>"+
+      '<img class="docShot" loading="lazy" decoding="async" src="'+esc(docShotSrc(f))+'" data-alt="'+esc(thumb(f.id,"w800"))+'" alt="'+esc(label)+'" onload="docShotOk(this)" onerror="docShotFail(this)">'+
+      '<span class="docBadge">PDF</span>'+
+    "</div>"+
+    '<div class="docMeta">'+
+      '<strong title="'+esc(f.name)+'">'+esc(label)+"</strong>"+
+      "<small>"+fmtSize(f.size)+(f.path ? " · "+esc(f.path) : "")+"</small>"+
+      '<a href="'+drive+'" target="_blank" rel="noopener">'+t("openFile")+ICO.ext+"</a>"+
+    "</div></div>";
+}
 function fileCard(f){
-  const isPdf = f.kind === "pdf";
-  const label = isPdf ? cleanName(f.name) : cleanName(f.name);
+  if(f.kind === "pdf") return docCard(f);
   return '<div class="file">'+
-    '<div class="fileTop"><span class="fileIcon">'+(isPdf?ICO.file:ICO.layers)+"</span>"+
-      '<div><strong title="'+esc(f.name)+'">'+esc(label)+"</strong></div></div>"+
+    '<div class="fileTop"><span class="fileIcon">'+ICO.layers+"</span>"+
+      '<div><strong title="'+esc(f.name)+'">'+esc(cleanName(f.name))+"</strong></div></div>"+
     "<small>"+fmtSize(f.size)+"</small>"+
     (f.path ? '<div class="path">'+ICO.folder+esc(f.path)+"</div>" : "")+
     '<a href="'+esc(f.webViewLink || ("https://drive.google.com/file/d/"+f.id+"/view"))+'" target="_blank" rel="noopener">'+t("openFile")+ICO.ext+"</a>"+
